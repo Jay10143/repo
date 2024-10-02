@@ -1,0 +1,13 @@
+version: "3.9"
+services:
+  postgres:
+    image: postgres:13.3
+    environment:
+      POSTGRES_DB: "sqldb"
+      POSTGRES_USER: "pguser"
+      POSTGRES_PASSWORD: "wpteam"
+    ports:
+      - "5432:5432"
+    volumes:
+      - ${PWD}/db-data/:/var/lib/postgresql/data/
+      - ${PWD}/init.sql:/docker-entrypoint-initdb.d/init.sql
