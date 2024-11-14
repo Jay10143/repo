@@ -263,68 +263,168 @@ INSERT INTO
 VALUES
     (
         1,
-        '{"type": "собака", "breed": "Лабрадор", "age": 5, "nickname": "Бетти", "weight": 25.50}'
+        '{
+                                               "type": "собака",
+                                               "breed": "Лабрадор",
+                                               "age": 5,
+                                               "nickname": "Бетти",
+                                               "weight": 25.50,
+                                               "owner": {
+                                                 "contact": {
+                                                   "phone": "+79991234567",
+                                                   "email": "ivan@example.com"
+                                                 }
+                                               },
+                                               "medical_info": {
+                                                 "vaccinated": true,
+                                                 "last_checkup": "2023-09-01"
+                                               }
+                                             }'
     ),
     (
         2,
-        '{"type": "кот", "breed": "Сиамский", "age": 3, "nickname": "Мурзик", "weight": 4.00}'
+        '{
+                                               "type": "кот",
+                                               "breed": "Сиамский",
+                                               "age": 3,
+                                               "nickname": "Мурзик",
+                                               "weight": 4.00,
+                                               "owner": {
+                                                 "contact": {
+                                                   "phone": "+79991234568",
+                                                   "email": "anastasia@example.com"
+                                                 }
+                                               },
+                                               "medical_info": {
+                                                 "vaccinated": false,
+                                                 "last_checkup": "2024-01-15"
+                                               }
+                                             }'
     ),
     (
         3,
-        '{"type": "собака", "breed": "Бульдог", "age": 4, "nickname": "Рекс", "weight": 30.00}'
+        '{
+                                               "type": "собака",
+                                               "breed": "Бульдог",
+                                               "age": 4,
+                                               "nickname": "Рекс",
+                                               "weight": 30.00,
+                                               "owner": {
+                                                 "contact": {
+                                                   "phone": "+79991234569",
+                                                   "email": "petr@example.com"
+                                                 }
+                                               },
+                                               "medical_info": {
+                                                 "vaccinated": true,
+                                                 "last_checkup": "2023-08-20"
+                                               }
+                                             }'
     ),
     (
         4,
-        '{"type": "птица", "breed": "Попугай", "age": 2, "nickname": "Петя", "weight": 1.20}'
+        '{
+                                               "type": "птица",
+                                               "breed": "Попугай",
+                                               "age": 2,
+                                               "nickname": "Петя",
+                                               "weight": 1.20,
+                                               "owner": {
+                                                 "contact": {
+                                                   "phone": "+79991234570",
+                                                   "email": "maria@example.com"
+                                                 }
+                                               },
+                                               "medical_info": {
+                                                 "vaccinated": true,
+                                                 "last_checkup": "2024-02-10"
+                                               }
+                                             }'
     ),
     (
         5,
-        '{"type": "кот", "breed": "Британец", "age": 6, "nickname": "Снежок", "weight": 5.50}'
+        '{
+                                               "type": "кот",
+                                               "breed": "Британец",
+                                               "age": 6,
+                                               "nickname": "Снежок",
+                                               "weight": 5.50,
+                                               "owner": {
+                                                 "contact": {
+                                                   "phone": "+79991234571",
+                                                   "email": "sergey@example.com"
+                                                 }
+                                               },
+                                               "medical_info": {
+                                                 "vaccinated": false,
+                                                 "last_checkup": "2024-03-15"
+                                               }
+                                             }'
     ),
     (
-        1,
-        '{"type": "собака", "breed": "Хаски", "age": 2, "nickname": "Луна", "weight": 22.00}'
+        8,
+        '{
+                                               "type": "собака",
+                                               "breed": "Хаски",
+                                               "age": 2,
+                                               "nickname": "Луна",
+                                               "weight": 22.00,
+                                               "owner": {
+                                                 "contact": {
+                                                   "phone": "+79991234567",
+                                                   "email": "ivan@example.com"
+                                                 }
+                                               },
+                                               "medical_info": {
+                                                 "vaccinated": true,
+                                                 "last_checkup": "2023-11-01"
+                                               }
+                                             }'
     ),
     (
-        2,
-        '{"type": "кот", "breed": "Персидский", "age": 7, "nickname": "Гарфилд", "weight": 6.00}'
+        9,
+        '{
+                                               "type": "кот",
+                                               "breed": "Персидский",
+                                               "age": 7,
+                                               "nickname": "Гарфилд",
+                                               "weight": 6.00,
+                                               "owner": {
+                                                 "contact": {
+                                                   "phone": "+79991234568",
+                                                   "email": "anastasia@example.com"
+                                                 }
+                                               },
+                                               "medical_info": {
+                                                 "vaccinated": false,
+                                                 "last_checkup": "2024-01-15"
+                                               }
+                                             }'
     ),
     (
-        3,
-        '{"type": "птица", "breed": "Канарейка", "age": 1, "nickname": "Соня", "weight": 0.50}'
-    ),
-    (
-        4,
-        '{"type": "собака", "breed": "Овчарка", "age": 3, "nickname": "Шерлок", "weight": 28.00}'
-    ),
-    (
-        5,
-        '{"type": "кот", "breed": "Мейн кун", "age": 4, "nickname": "Мила", "weight": 8.00}'
-    ),
-    (
-        1,
-        '{"type": "собака", "breed": "Йоркширский терьер", "age": 1, "nickname": "Чаки", "weight": 3.50}'
-    ),
-    (
-        2,
-        '{"type": "кот", "breed": "Сфинкс", "age": 5, "nickname": "Феликс", "weight": 4.20}'
-    ),
-    (
-        3,
-        '{"type": "собака", "breed": "Далматин", "age": 2, "nickname": "Спотти", "weight": 20.00}'
-    ),
-    (
-        4,
-        '{"type": "кролик", "breed": "Карликовый", "age": 1, "nickname": "Bunny", "weight": 1.00}'
-    ),
-    (
-        5,
-        '{"type": "птица", "breed": "Попугай", "age": 3, "nickname": "Рио", "weight": 1.80}'
+        10,
+        '{
+                                               "type": "птица",
+                                               "breed": "Канарейка",
+                                               "age": 1,
+                                               "nickname": "Соня",
+                                               "weight": 0.50,
+                                               "owner": {
+                                                 "contact": {
+                                                   "phone": "+79991234569",
+                                                   "email": "petr@example.com"
+                                                 }
+                                               },
+                                               "medical_info": {
+                                                 "vaccinated": true,
+                                                 "last_checkup": "2024-05-20"
+                                               }
+                                             }'
     );
 
 CREATE TABLE children (
     id INT PRIMARY KEY,
-    employee_id INT REFERENCES employees(id),
+    employee_id INT REFERENCES employees(id) UNIQUE,
     child_data JSON NOT NULL
 );
 
@@ -334,60 +434,87 @@ VALUES
     (
         1,
         1,
-        '{"name": "Alice", "gender": "Female", "age": 7}'
+        '[{"name":"Alice","gender":"Female","age":7},{"name":"Aaron","gender":"Male","age":5}]'
     ),
     (
         2,
-        1,
-        '{"name": "Bob", "gender": "Male", "age": 5}'
+        2,
+        '[{"name":"Bob","gender":"Male","age":5},{"name":"Bella","gender":"Female","age":3}]'
     ),
     (
         3,
-        2,
-        '{"name": "Charlie", "gender": "Male", "age": 8}'
+        3,
+        '[{"name":"Charlie","gender":"Male","age":8},{"name":"Catherine","gender":"Female","age":6},{"name":"Cody","gender":"Male","age":4}]'
     ),
     (
         4,
-        2,
-        '{"name": "Daisy", "gender": "Female", "age": 2}'
+        4,
+        '[{"name":"Daisy","gender":"Female","age":2}]'
     ),
     (
         5,
-        3,
-        '{"name": "Eve", "gender": "Female", "age": 6}'
+        5,
+        '[{"name":"Eve","gender":"Female","age":6}]'
     ),
     (
         6,
-        3,
-        '{"name": "Frank", "gender": "Male", "age": 4}'
+        6,
+        '[{"name":"Frank","gender":"Male","age":4},{"name":"Fiona","gender":"Female","age":3}]'
     ),
     (
         7,
-        4,
-        '{"name": "Grace", "gender": "Female", "age": 3}'
+        7,
+        '[{"name":"Grace","gender":"Female","age":3}]'
     ),
     (
         8,
-        5,
-        '{"name": "Hank", "gender": "Male", "age": 9}'
+        8,
+        '[{"name":"Hank","gender":"Male","age":9},{"name":"Helena","gender":"Female","age":1}]'
     ),
     (
         9,
-        1,
-        '{"name": "Ivy", "gender": "Female", "age": 1}'
+        9,
+        '[{"name":"Ivy","gender":"Female","age":1}]'
     ),
     (
         10,
-        2,
-        '{"name": "Jack", "gender": "Male", "age": 10}'
+        10,
+        '[{"name":"Jack","gender":"Male","age":10},{"name":"Jade","gender":"Female","age":7},{"name":"James","gender":"Male","age":4}]'
+    ),
+    (
+        11,
+        11,
+        '[{"name":"Kathy","gender":"Female","age":2}]'
+    ),
+    (
+        12,
+        12,
+        '[{"name":"Liam","gender":"Male","age":5},{"name":"Lara","gender":"Female","age":3}]'
+    ),
+    (
+        13,
+        13,
+        '[{"name":"Mark","gender":"Male","age":6},{"name":"Mia","gender":"Female","age":1}]'
+    ),
+    (
+        14,
+        14,
+        '[{"name":"Nina","gender":"Female","age":2}]'
+    ),
+    (
+        15,
+        15,
+        '[{"name":"Oscar","gender":"Male","age":4}]'
     );
 
+-- Создание таблицы для хобби сотрудников с колонкой JSON
 CREATE TABLE hobbies (
     id SERIAL PRIMARY KEY,
     employee_id INT REFERENCES employees(id),
     hobby_data JSON NOT NULL
 );
 
+-- Вставка примерных записей в таблицу хобби с горными лыжами и сноубордом
 INSERT INTO
     hobbies (employee_id, hobby_data)
 VALUES
